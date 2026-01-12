@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Running paths </title>
+</head>
+<body>
+   <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Chittenden County<br> <a href="routes.html"><span>Running Routes</span></a></h1>
+            <p class="site-tagline">Discover paths across Vermont's most vibrant county</p>
+        </div>
+       
+    </header>
+
+    <nav class="filters">
+        <div class="container">
+            <div class="filter-group">
+                <label for="town-filter">Town</label>
+                <select id="town-filter">
+                    <option value="all">All Towns</option>
+                    <option value="burlington">Burlington</option>
+                    <option value="south-burlington">South Burlington</option>
+                    <option value="winooski">Winooski</option>
+                    <option value="essex">Essex</option>
+                    <option value="williston">Williston</option>
+                    <option value="shelburne">Shelburne</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="distance-filter">Distance</label>
+                <select id="distance-filter">
+                    <option value="all">All Distances</option>
+                    <option value="short">Under 5K</option>
+                    <option value="medium">5K - 10K</option>
+                    <option value="long">10K+</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="difficulty-filter">Difficulty</label>
+                <select id="difficulty-filter">
+                    <option value="all">All Levels</option>
+                    <option value="easy">Easy</option>
+                    <option value="moderate">Moderate</option>
+                    <option value="challenging">Challenging</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="surface-filter">Surface</label>
+                <select id="surface-filter">
+                    <option value="all">All Surfaces</option>
+                    <option value="paved">Paved</option>
+                    <option value="trail">Trail</option>
+                    <option value="mixed">Mixed</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main class="routes-container">
+        <div class="container">
+            <div class="routes-grid" id="routes-grid">
+                <!-- Routes will be dynamically inserted here -->
+            </div>
+            <div class="no-results" id="no-results" style="display: none;">
+                <p>No routes match your filters. Try adjusting your criteria.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Built for runners, by runners. Have a route to share? Email us your GPX file and route details.</p>
+        </div>
+    </footer>
+ <script src="main.js"></script> 
+ <script src="routes.js"></script>  
+</body>
+</html>

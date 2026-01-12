@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route Details - Chittenden County Running Routes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="route-detail.css">
+</head>
+<body>
+    <header class="site-header site-header-small">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Routes</a>
+            <h1 class="route-title" id="route-title">Loading...</h1>
+            <p class="route-subtitle" id="route-subtitle"></p>
+        </div>
+    </header>
+
+    <main class="route-detail">
+        <div class="container">
+            <div class="route-detail-grid">
+                <div class="route-main">
+                    <div class="map-container">
+                        <div id="map" class="route-map"></div>
+                        <div class="map-placeholder" id="map-placeholder">
+                            <p>Map visualization will appear here with GPX data</p>
+                        </div>
+                    </div>
+
+                    <div class="route-description">
+                        <h2>About This Route</h2>
+                        <p id="route-description"></p>
+                    </div>
+
+                    <div class="route-features">
+                        <h2>Route Features</h2>
+                        <ul id="route-features">
+                            <li>Detailed features will be added based on route data</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="route-sidebar">
+                    <div class="stats-card">
+                        <h3>Route Stats</h3>
+                        <div class="stat-row">
+                            <span class="stat-label">Distance</span>
+                            <span class="stat-value" id="stat-distance">-</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">Elevation Gain</span>
+                            <span class="stat-value" id="stat-elevation">-</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">Difficulty</span>
+                            <span class="stat-value" id="stat-difficulty">-</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">Surface Type</span>
+                            <span class="stat-value" id="stat-surface">-</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">Location</span>
+                            <span class="stat-value" id="stat-location">-</span>
+                        </div>
+                    </div>
+
+                    <div class="download-card">
+                        <h3>Download Route</h3>
+                        <p>Load this route into your running app:</p>
+                        <a href="#" class="download-button" id="download-gpx">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download GPX File
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Tips</h3>
+                        <ul>
+                            <li>Check weather conditions before heading out</li>
+                            <li>Bring water for routes over 5 miles</li>
+                            <li>Let someone know your route</li>
+                            <li>Run against traffic on roads</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Built for runners, by runners. Have a route to share? Email us your GPX file and route details.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/routes-data.js"></script>
+    <script src="js/route-detail.js"></script>
+</body>
+</html>
